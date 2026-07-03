@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #fafafa;
+  color: #2c3e50;
+}
+
+/* ==========================================================================
+   AUTHENTICATION SCREEN (Modern Professional Layout)
+   ========================================================================== */
+.login-screen-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4ecf7 100%);
+}
+
+.login-card-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  width: 760px;
+  min-height: 460px;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Left Content Form Panel Wrapper */
+.login-card-container .form-inner-content {
+  flex: 1.2;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-card-container h2 {
+  margin: 0 0 6px 0;
+  color: #2c3e50;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.sub-headline {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin: 0 0 24px 0;
+}
+
+.form-input-field {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.form-input-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #34495e;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-input-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid #dcdde1;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fafafa;
+  transition: all 0.2s ease;
+}
+
+.form-input-field input:focus {
+  outline: none;
+  border-color: #0f4c3a;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(15, 76, 58, 0.1);
+}
+
+.login-action-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0f4c3a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.login-action-btn:hover {
+  background-color: #0a3629;
+}
+
+.toggle-auth-msg {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.toggle-auth-link {
+  color: #0f4c3a;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.toggle-auth-link:hover {
+  color: #16a085;
+}
+
+/* Right Branding Visual Anchor Panel Layout */
+.minimal-brand-side-panel {
+  flex: 0.8;
+  background-color: #0f4c3a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.brand-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+/* ==========================================================================
+   MAIN DASHBOARD & GRID CARDS
+   ========================================================================== */
+.app-main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  border-bottom: 1px solid #f1f2f6;
+}
+
+.app-brand-logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2c3e50;
+  cursor: pointer;
+}
+
+.food-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.food-card-wrapper {
+  background: #ffffff;
+  border: 1px solid #f1f2f6;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.01);
+}
+
+.food-card-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.food-card-body { padding: 18px; }
+
+/* ==========================================================================
+   BASKET VIEWS, SECURE PAY WINDOWS & TIMELINE
+   ========================================================================== */
+.basket-checkout-layout { display: flex; gap: 40px; margin-top: 25px; }
+.basket-items-list { flex: 2; background: white; padding: 20px; border-radius: 8px; border: 1px solid #f1f2f6;}
+.basket-summary-card { flex: 1; background: #f1f2f6; padding: 25px; border-radius: 8px; height: fit-content; text-align: center;}
+
+.payment-processing-box, .delivery-monitor-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #f1f2f6;
+  margin-top: 20px;
+}
+
+.delivery-success-check { font-size: 55px; text-align: center; color: #2ed573; }
+.delivery-view-container { text-align: center; }
+.delivery-monitor-box { text-align: left; max-width: 480px; margin: 25px auto; }
